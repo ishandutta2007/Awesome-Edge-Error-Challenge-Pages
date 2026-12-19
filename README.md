@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Custom Pages, Turnstile & Waiting Room](https://cloudflare.com)**  
-
-  Edge customization and protection suite enabling branded WAF block pages, 5xx origin error templates, Turnstile smart bot challenges, and virtual waiting rooms across 300+ global cities.
-
-
-
-- **[Netlify (Custom Error Pages & Edge Middleware)](https://netlify.com)**  
-
-  Composable web platform supporting declarative `_redirects` custom `404`/`500` error pages, password-protected previews, and Deno-powered Edge Functions for dynamic request interception.
-
-
-
-- **[Vercel (Firewall Challenge & Custom Error Routing)](https://vercel.com)**  
-
-  Frontend cloud platform offering custom `404`/`500` static fallback pages, Vercel Firewall bot challenge screens, IP blocking, and Edge Middleware maintenance redirects.
-
-
-
-- **[Fastly (Synthetic Edge Responses & Waiting Room)](https://fastly.com)**  
-
-  Programmable edge cloud allowing engineers to serve synthetic `503`/`504` branded error pages, edge maintenance screens, and virtual waiting rooms directly from VCL or Fastly Compute.
-
-
-
-- **[Akamai EdgeWorkers & Akamai Failover/Error Pages](https://akamai.com)**  
-
-  Global edge delivery platform providing custom branded error responses, Bot Manager challenge pages, and origin-down failover templates at ISP edge PoPs.
-
-
-
-- **[AWS CloudFront (Custom Error Responses & AWS WAF Captcha)](https://amazon.com)**  
-
-  Managed CDN supporting custom error page caching/mapping for HTTP 4xx/5xx status codes alongside AWS WAF challenge interstitials and CloudFront Functions.
-
-
-
-- **[Atlassian Statuspage](https://atlassian.com)**  
-
-  Industry-standard hosted incident communication and status page service allowing teams to publish real-time outage updates, maintenance windows, and component health metrics.
-
-
-
-- **[Better Stack (Status Pages & Uptime)](https://betterstack.com)**  
-
-  Modern developer observability and incident management platform featuring fast, customizable branded status pages, automated uptime checks, and subscriber notifications.
-
-
-
-- **[Cachet (Hosted / Enterprise Distributions)](https://cachethq.io)**  
-
-  Popular status page system with a clean Bootstrap interface, REST API for automated incident updates, scheduled maintenance notices, and multi-language support.
-
-
-
-- **[Instatus](https://instatus.com)**  
-
-  Fast, static-generated hosted status page platform offering custom domains, automated monitoring integrations, and instant outage notifications.
+| Product | Description | Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare Custom Pages, Turnstile & Waiting Room](https://cloudflare.com)** | Edge customization and protection suite enabling branded WAF block pages, 5xx origin error templates, Turnstile smart bot challenges, and virtual waiting rooms across 300+ global cities. | Pro starts at **$20/month** (billed annually) or **$25/month** (monthly); Business starts at **$200/month** (required for Waiting Room). | Free forever plan includes unlimited Turnstile verifications (up to 20 widgets, 10 hostnames/widget); Waiting Room is not included on Free/Pro. |
+| **[Netlify (Custom Error Pages & Edge Middleware)](https://netlify.com)** | Composable web platform supporting declarative `_redirects` custom `404`/`500` error pages, password-protected previews, and Deno-powered Edge Functions for dynamic request interception. | Pro starts at **$20/month** (3,000 monthly credits, unlimited team members). | Free forever plan includes **300 credits/month** (hard limit; sites pause when exhausted) and 1-day log/analytics retention. |
+| **[Vercel (Firewall Challenge & Custom Error Routing)](https://vercel.com)** | Frontend cloud platform offering custom `404`/`500` static fallback pages, Vercel Firewall bot challenge screens, IP blocking, and Edge Middleware maintenance redirects. | Pro starts at **$20/month** per deploying seat (includes $20/month pooled usage credit). | Hobby free forever plan (non-commercial) includes **100 GB/month** bandwidth, **1M edge requests/month**, **1M function invocations/month**, and 4 hours active CPU. |
+| **[Fastly (Synthetic Edge Responses & Waiting Room)](https://fastly.com)** | Programmable edge cloud allowing engineers to serve synthetic `503`/`504` branded error pages, edge maintenance screens, and virtual waiting rooms directly from VCL or Fastly Compute. | Pay-as-you-go starts at **$0.08–$0.12/GB** (North America/Europe) after free allowance. | Free Developer tier (credit card required) includes **100–200+ GB/month** CDN bandwidth, **1M–2M CDN requests/month**, and **10M Compute (Wasm) requests/month**. |
+| **[Akamai EdgeWorkers & Akamai Failover/Error Pages](https://akamai.com)** | Global edge delivery platform providing custom branded error responses, Bot Manager challenge pages, and origin-down failover templates at ISP edge PoPs. | Enterprise contract pricing (requires Akamai Ion delivery base; contact sales for production rates). | Free Evaluation tier (unlimited time, non-production) or Free Trial via Akamai Ion; capped at **200 EdgeWorker IDs**, **512 KB** compressed bundle, **10 ms CPU / 1.5 MB RAM** (Basic Compute). |
+| **[AWS CloudFront (Custom Error Responses & AWS WAF Captcha)](https://amazon.com)** | Managed CDN supporting custom error page caching/mapping for HTTP 4xx/5xx status codes alongside AWS WAF challenge interstitials and CloudFront Functions. | CloudFront starts at **$0.085/GB** (first 10 TB/month in NA/EU); AWS WAF Captcha is **$0.40 per 1,000 CAPTCHA attempts**. | Always-free CloudFront tier includes **1 TB data transfer out** and **10M HTTP/HTTPS requests/month**; AWS WAF Captcha has no free tier. |
+| **[Atlassian Statuspage](https://atlassian.com)** | Industry-standard hosted incident communication and status page service allowing teams to publish real-time outage updates, maintenance windows, and component health metrics. | Hobby starts at **$29/month** (250 subscribers, 5 team members, custom domain); Startup starts at **$99/month**. | Free forever plan (public pages only) includes **100 subscribers**, **2 team members**, **25 components**, and **2 metrics** (no custom domain/SMS). |
+| **[Better Stack (Status Pages & Uptime)](https://betterstack.com)** | Modern developer observability and incident management platform featuring fast, customizable branded status pages, automated uptime checks, and subscriber notifications. | Paid responder plans start at **$29/month** (or ~$24–$25/month billed annually). | Free forever plan includes **1 status page** (Better Stack branded), **10 monitors/heartbeats** (3-min checks), and **3 GB logs** (3-day retention). |
+| **[Cachet (Hosted / Enterprise Distributions)](https://cachethq.io)** | Popular status page system with a clean Bootstrap interface, REST API for automated incident updates, scheduled maintenance notices, and multi-language support. | Core software is **$0** (BSD-3-Clause self-hosted); third-party managed hosting (e.g., Stellar Hosted) starts at **€49/month**. | Self-hosted core has **no artificial limits** (unlimited components, metrics, subscribers); third-party managed hosts offer time-limited trials rather than a permanent free tier. |
+| **[Instatus](https://instatus.com)** | Fast, static-generated hosted status page platform offering custom domains, automated monitoring integrations, and instant outage notifications. | Pro starts at **$20/month** (or **$15/month** billed annually); Business starts at **$300/month**. | Starter free forever plan includes **1 public status page** (no custom domain), **15 monitors** (2-min checks), **200 email subscribers**, and **5 team members**. |
 
 
 
