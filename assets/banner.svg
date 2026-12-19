@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020" />
+      <stop offset="50%" stop-color="#111936" />
+      <stop offset="100%" stop-color="#090d1a" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="60%" stop-color="#e0e7ff" />
+      <stop offset="100%" stop-color="#67e8f9" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="140" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="9s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="140;180;140" dur="7s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="180" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="180;130;180" dur="8s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Edge Pulse Line (Background Layer) -->
+  <path d="M 0 265 Q 300 230 600 265 T 1200 255" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.35" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="32" dur="2.5s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Decorative Status Pill (Background/Bottom) -->
+  <g transform="translate(470, 232)">
+    <rect width="260" height="32" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <circle cx="24" cy="16" r="5" fill="#22c55e">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="40" y="21" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#cbd5e1">
+      4xx/5xx • PoW • Waiting Rooms • Status
+    </text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on Top) -->
+  <g text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="128" font-size="42" font-weight="800" fill="url(#textGrad)" letter-spacing="-0.5">
+      Awesome Edge Error &amp; Challenge Pages
+    </text>
+    <text x="600" y="176" font-size="19" font-weight="400" fill="#94a3b8">
+      Curated Ecosystem of Custom Error Pages, PoW Bot Challenges, Waiting Rooms &amp; Status Portals
+    </text>
+  </g>
+</svg>
